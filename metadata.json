@@ -1,0 +1,6 @@
+{
+  "name": "CAO THỦ RUBIK ANH KHÔI",
+  "description": "Ứng dụng bấm giờ giải Rubik 3x3 chuyên nghiệp dành cho Anh Khôi: camera kép kéo thả & zoom, leo Rank Đồng đến Thách Đấu, lưu video PB & gần PB (+3s), Ao5/Ao12 và thống kê ngoại tuyến.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
